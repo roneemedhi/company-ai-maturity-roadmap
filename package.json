@@ -1,0 +1,12 @@
+{
+ "name": "company-ai-maturity-roadmap",
+ "version": "1.0.0",
+ "private": false,
+ "type": "module",
+ "description": "Climb AI maturity levels without skipping steps",
+ "scripts": {
+  "test": "node --test tests/logic.test.mjs",
+  "start": "python3 -m http.server 8000"
+ },
+ "license": "MIT"
+}
