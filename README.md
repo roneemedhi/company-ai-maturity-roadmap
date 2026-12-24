@@ -2,8 +2,8 @@
 
 Climb AI maturity levels without skipping steps.
 
-## Live Production App
-https://aimaturity.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://aimaturity.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Executives and transformation leaders. Companies jump to agents before policy, prompts or process exist.
