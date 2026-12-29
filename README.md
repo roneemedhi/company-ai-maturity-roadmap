@@ -9,6 +9,8 @@ This roadmap maps where a company actually is on AI maturity, then sequences the
 
 ![Company AI Maturity Roadmap showing Maturity mountain, Level 1 individual chat to Level 4 AI in products](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Executives and transformation leaders planning AI adoption beyond the first pilot.
